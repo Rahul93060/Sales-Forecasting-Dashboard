@@ -251,6 +251,8 @@ This project helps businesses to:
 🏫 Lovely Professional University
 
 🔗 GitHub: **https://github.com/Rahul93060**
+Live-Link:https://rahul93060-retail-sales-forecasting.streamlit.app/
+
 
 ---
 
